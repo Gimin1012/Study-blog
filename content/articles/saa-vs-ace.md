@@ -18,5 +18,3 @@ Google Cloud ACE（Associte Cloud Engineer）側重部署和日常維運。可�
 延伸閱讀：[[articles/index|全部文章]]
 
 原文：[雲端證照該考哪張？](https://www.cxcxc.io/blog/which-cloud-certification/)
-
-測試用，等一下拿掉
