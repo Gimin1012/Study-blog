@@ -29,8 +29,28 @@ jobs:
           quartz-version: '5.5.0'
           base-url: ${{ steps.pages.outputs.base_url }}
 
-  deploy:
+  test:
     needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check article title and date
+        shell: bash
+        run: |
+          while IFS= read -r -d '' file; do
+            case "$file" in
+              content/raw/*|content/private/*|content/wiki/*|content/drafts/*|content/templates/*) continue ;;
+            esac
+            for field in title date; do
+              if ! awk -v field="$field" 'NR==1 && $0 !~ /^---[[:space:]]*$/ {exit} NR>1 && /^---[[:space:]]*$/ {exit} NR>1 && $0 ~ ("^" field ":[[:space:]]*[^[:space:]]") {found=1} END {exit !found}' "$file"; then
+                printf 'Missing %s: %s\n' "$field" "$file" >&2
+                exit 1
+              fi
+            done
+          done < <(git ls-files -z -- 'content/*.md')
+
+  deploy:
+    needs: test
     runs-on: ubuntu-latest
     permissions:
       pages: write
