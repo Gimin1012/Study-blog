@@ -1,5 +1,6 @@
 ---
 title: 網工班學習歷程
+date: 2026-12-16
 description: 從 Cisco 路由與交換、Linux 系統管理到 Kubernetes 與 VMware vSphere 的課堂實作與故障排查筆記。
 ---
 
