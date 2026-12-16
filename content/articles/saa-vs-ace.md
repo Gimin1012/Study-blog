@@ -2,7 +2,7 @@
 title: SAA 和 ACE 差在哪：讀後筆記
 date: 2026-12-16
 description: 從架構設計和部署維運兩種工作出發，比較 AWS SAA 與 Google Cloud ACE。
-tags: [證照, AWS, GoogleCloud]
+tags: [雲端證照, AWS, GoogleCloud]
 ---
 
 ## SAA 和 ACE 各練什麼
