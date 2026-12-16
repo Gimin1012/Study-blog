@@ -9,7 +9,7 @@ tags: [雲端證照, AWS, GoogleCloud]
 
 AWS SAA 側重架構設計。比如替網站挑儲存或運算服務時，要考量流量、故障復原和成本。
 
-Google Cloud ACE（Associte Cloud Engineer）側重部署和日常維運。可以用部署一個服務當練習，接著設定權限、確認服務有在運作，再查看監控。
+Google Cloud ACE（Associate Cloud Engineer）側重部署和日常維運。可以用部署一個服務當練習，接著設定權限、確認服務有在運作，再查看監控。
 
 ## 怎麼選
 
